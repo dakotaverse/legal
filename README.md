@@ -5,8 +5,8 @@ HTML
 
 <h2>In plain words</h2>
 <ul>
-  <li>By using acmestudio.com, you agree to these terms with Acme Studio LLC.</li>
-  <li>Use acmestudio.com lawfully and don’t try to harm it or other people.</li>
+  <li>By using womp, you agree to these terms with womp womp llc.</li>
+  <li>Use womp lawfully and don’t try to harm it or other people.</li>
   <li>Keep your login details safe; you are responsible for what happens in your account.</li>
   <li>Prices and product details are shown before you buy; an order becomes a contract once we confirm it.</li>
   <li>We ship within the times shown at checkout and tell you if there’s a delay.</li>
